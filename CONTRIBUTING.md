@@ -6,4 +6,4 @@
 - Sign your commits off: `git commit -s`.
 - No keys, passwords, logs or data of real people, in files or pictures.
 
-Rules of the tool itself: [byteprint](https://github.com/byteprinthq/byteprint/blob/main/CONTRIBUTING.md).
+Rules of the tool itself: [bloxent](https://github.com/bloxent/bloxent/blob/main/CONTRIBUTING.md).

@@ -1,152 +1,190 @@
 <p align="center">
-  <img src="https://github.com/byteprinthq/.github/raw/main/profile/banner.png" alt="Byteprint, extensions for Pterodactyl v2" width="100%">
+  <img src="https://github.com/bloxent/.github/raw/main/profile/banner.png" alt="Bloxent, extensions for Pterodactyl v2" width="100%">
 </p>
 
 <p align="center">
   <a href="#install">Install</a> &nbsp;&nbsp;
-  <a href="https://byteprinthq.github.io/">Website with pictures</a> &nbsp;&nbsp;
-  <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
-  <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">50 extensions</a> &nbsp;&nbsp;
-  <a href="https://github.com/byteprinthq/starter">Build your own</a> &nbsp;&nbsp;
+  <a href="https://bloxent.github.io/">Website with pictures</a> &nbsp;&nbsp;
+  <a href="https://github.com/bloxent/bloxent">The tool</a> &nbsp;&nbsp;
+  <a href="https://github.com/bloxent/roost">The look</a> &nbsp;&nbsp;
+  <a href="#extensions">57 extensions</a> &nbsp;&nbsp;
+  <a href="https://github.com/bloxent/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
 
-## What Byteprint is
+## What Bloxent is
 
-Byteprint adds things to your **Pterodactyl v2** panel, and takes them away again. One command, `byp`, installs an extension, looks at your panel afterwards, and puts everything back if the panel does not answer any more.
+**Extensions and a new look for Pterodactyl v2. Installed with one command, undone with another.** A volunteer project by Zrzur.
 
-- **50 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
-- **Roost**, a complete new look, with a studio where you press any part of the panel and change it
-- **A way back** before every change: `byp undo`
-- **A kit for builders**: start, try and pack your own extension
-- **Seven languages** in every extension: English, Arabic, German, French, Spanish, Russian and Chinese
+There are 57 extensions, for worlds, players, mods, backups and more. They do their work in the panel itself, in the browser.
 
-It is free. There is no paid part, no advertising and no tracking.
+- **For your game:** Minecraft plugins, mods, versions and worlds, and pages of their own for Rust, ARK, FiveM, Palworld, Valheim, Terraria, Counter-Strike 2 and more
+- **For every server:** backups, a trash for deleted files, logs that say why a server does not start, alerts, databases, planned restarts
+- **For the owner:** tickets, staff roles, subdomains, a status page, statistics, actions on many servers at once
+- **Roost**, the new look: every server is its own world, and in its studio you press any part of the panel and change it
+- **`blx`**, the tool: one line installs, `blx undo` goes back
+
+Every extension speaks English, Arabic, German, French, Spanish, Russian and Chinese. There is no advertising and no tracking.
+
+### Why it is called Bloxent
+
+*Blox* are blocks, *extent* is how far something reaches. Your panel is the base, every extension is one block you put on it, and the panel reaches as far as you build. The logo shows it: three blocks stand, the fourth is just arriving. A block comes out again too, with `blx undo`, and the panel stands as before.
 
 ## Install
 
-On the Linux machine your panel is on, installed directly or in Docker:
+Every extension here is an ordinary extension of Pterodactyl's own extension system. You can install it with our tool or without it.
 
-    curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh
+| | Without our tool | With `blx` on the machine | With our page **Admin, Bloxent** |
+|---|---|---|---|
+| **How** | Download the `.pteroext` file from the releases of the extension. In the panel: **Admin, Extensions, Install**, choose the file, tick **Enable after install** | `blx install saves` | One press |
+| **Afterwards** | The panel does not check whether it still runs | `blx` looks at the panel. If it does not answer, everything goes back | The page looks whether the extension starts. An update that does not start goes back |
+| **Going back** | Remove the extension in the panel | `blx undo` | The version before, with one press |
+| **Updates** | Install the newer file the same way | `blx update` | One press, or by themselves at night |
 
-Then take what you like, with the address of its page or by its name:
+[Backups](https://github.com/bloxent/backups-plus), [Server List](https://github.com/bloxent/motd), [Scanner](https://github.com/bloxent/scanner) and [Web Domains](https://github.com/bloxent/proxy) also need our extension [Node](https://github.com/bloxent/node) and its small program on the machine of your game servers. `blx` brings the extension Node along; by hand you install it first. Roost is switched on under **Admin, Themes**.
 
-    byp install https://github.com/byteprinthq/roost
-    byp install saves
+**The tool.** On the Linux machine your panel is on, installed directly or in Docker:
+
+    curl -fsSL https://github.com/bloxent/bloxent/releases/latest/download/install.sh | sh
+
+The first time, this line brings everything: `blx`, its page in the admin area, all extensions and Roost. `blx undo` takes all of it back. If you would rather choose, bring only the tool and take what you like, by name or by the address of its page:
+
+    curl -fsSL https://github.com/bloxent/bloxent/releases/latest/download/install.sh | sh -s -- --only-tool
+    blx install saves
+    blx install https://github.com/bloxent/market
 
 | You want | You type |
 |---|---|
-| Everything, with the arrow keys | `byp` |
-| Newer versions | `byp update` |
-| The last change gone | `byp undo` |
-| An extension gone | `byp remove saves` |
-| To know what is wrong | `byp doctor` |
+| Everything, with the arrow keys | `blx` |
+| Newer versions | `blx update` |
+| The last change gone | `blx undo` |
+| An extension gone | `blx remove saves` |
+| To know what is wrong | `blx doctor` |
 
-Everything comes from the releases in this organisation. What was tested, and what not yet, stands in the [README of the tool](https://github.com/byteprinthq/byteprint#good-to-know-before-you-start).
+What was tested, and what not yet, stands in the [README of the tool](https://github.com/bloxent/bloxent#good-to-know-before-you-start).
 
 ## Roost, the look
 
 Every server is a world of its own. The sun is up while it runs, and it is night when it is off.
 
-<a href="https://github.com/byteprinthq/roost"><img src="https://github.com/byteprinthq/roost/raw/main/art/server.webp" alt="A server page in Roost, with a landscape, numbers and the console" width="100%"></a>
+<a href="https://github.com/bloxent/roost"><img src="https://github.com/bloxent/roost/raw/main/art/server.webp" alt="A server page in Roost, with a landscape, numbers and the console" width="100%"></a>
 
 **Loupe** is its studio. Your real panel is in the middle. Press something, change it, and save when you like it. Nobody sees it before that.
 
-<a href="https://github.com/byteprinthq/roost"><img src="https://github.com/byteprinthq/roost/raw/main/art/loupe.webp" alt="The studio Loupe: designs on the left, the real panel beside them" width="100%"></a>
+<a href="https://github.com/bloxent/roost"><img src="https://github.com/bloxent/roost/raw/main/art/loupe.webp" alt="The studio Loupe: designs on the left, the real panel beside them" width="100%"></a>
 
 Right to left in Arabic, and made for the phone too:
 
-<p align="center"><a href="https://github.com/byteprinthq/roost"><img src="https://github.com/byteprinthq/roost/raw/main/art/arabic.webp" alt="The servers in Arabic, from right to left" width="68%"></a> <a href="https://github.com/byteprinthq/roost"><img src="https://github.com/byteprinthq/roost/raw/main/art/phone.webp" alt="The servers on a phone" width="26%"></a></p>
+<p align="center"><a href="https://github.com/bloxent/roost"><img src="https://github.com/bloxent/roost/raw/main/art/arabic.webp" alt="The servers in Arabic, from right to left" width="68%"></a> <a href="https://github.com/bloxent/roost"><img src="https://github.com/bloxent/roost/raw/main/art/phone.webp" alt="The servers on a phone" width="26%"></a></p>
 
 ## Extensions
 
-Each has a repository with a picture of every feature, what it needs, and what it cannot do. All of them are shown in Roost and also work with the look the panel comes with.
+Each has a repository with a picture of every feature, what it needs, and what it cannot do. They are built from the panel's own parts and colours, so they share one design and work with the look the panel comes with as well as with Roost.
 
 ### For every server
 
 | | What it does |
 |---|---|
-| [Files](https://github.com/byteprinthq/files) | Search all files of a server, see what takes the space, fetch files from an address and get earlier versions back. |
-| [Trash](https://github.com/byteprinthq/trash) | Deleted files wait in a trash and can be brought back. |
-| [Saves](https://github.com/byteprinthq/saves) | See, copy, switch, download, upload and wipe the saves and worlds of game servers, by hand or by plan, with a way back. |
-| [Logs](https://github.com/byteprinthq/logs) | Find out why a server does not run: every log in one place, known problems in plain words, and links for helpers without private things. |
-| [Console Tools](https://github.com/byteprinthq/commands) | A console you like to use: own buttons for commands, suggestions while you type, search, colours, and a small console on every page. |
-| [Config](https://github.com/byteprinthq/config) | The settings files of a game server as clear forms, for Minecraft, Rust, ARK, Palworld and more. |
-| [Automation](https://github.com/byteprinthq/automation) | When this happens, do that: rules for a server, put together by choosing. |
-| [Planner](https://github.com/byteprinthq/planner) | A calendar of everything that runs by itself on your servers, schedules in plain words, and planned maintenance from the warning to the check. |
-| [Templates](https://github.com/byteprinthq/templates) | Save a finished game server as a template, with its settings, plugins and start, and make new servers from it. Passwords and keys stay out. |
-| [Backups](https://github.com/byteprinthq/backups-plus) | Encrypted backups that only save what changed, with single files to bring back, a plan and regular checks. |
-| [Databases](https://github.com/byteprinthq/databases-plus) | Work with the databases of a server in the panel: look into tables, change rows, run SQL, import, export and copy. |
-| [Importer](https://github.com/byteprinthq/importer) | Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end. |
-| [Alerts](https://github.com/byteprinthq/alerts) | Hear at once when something happens to your server: on Zrzur, by email or at an address of your own. |
-| [Hooks](https://github.com/byteprinthq/hooks) | Signed messages to an address of your own for everything that happens on the panel, and an honest address that says whether everything is well. |
-| [Apps](https://github.com/byteprinthq/apps) | For bots, websites and programs: code from Git, settings, packages, start file, and why it stopped. |
+| [Files](https://github.com/bloxent/files) | Folders beside the list, tabs, archives, tables, NBT and databases in the browser, large uploads that go on after a break, search and earlier versions. |
+| [Trash](https://github.com/bloxent/trash) | Deleted files wait in a trash and can be brought back. |
+| [Saves](https://github.com/bloxent/saves) | See, copy, switch, download, upload and wipe the saves and worlds of game servers, by hand or by plan, with a way back. |
+| [Logs](https://github.com/bloxent/logs) | Find out why a server does not run: every log in one place, known problems in plain words, and links for helpers without private things. |
+| [Console Tools](https://github.com/bloxent/commands) | A console you like to use: own buttons for commands, suggestions while you type, search, colours, and a small console on every page. |
+| [Config](https://github.com/bloxent/config) | The settings files of a game server as clear forms, for Minecraft, Rust, ARK, Palworld and more. |
+| [Automation](https://github.com/bloxent/automation) | When this happens, do that: rules for a server, put together by choosing. |
+| [Planner](https://github.com/bloxent/planner) | A calendar of everything that runs by itself on your servers, schedules in plain words, and planned maintenance from the warning to the check. |
+| [Templates](https://github.com/bloxent/templates) | Save a finished game server as a template, with its settings, plugins and start, and make new servers from it. Passwords and keys stay out. |
+| [Backups](https://github.com/bloxent/backups-plus) | Encrypted backups that only save what changed, with single files to bring back, a plan and regular checks. |
+| [Databases](https://github.com/bloxent/databases-plus) | MySQL, PostgreSQL, MongoDB and Redis for every server, and a desk for them: rows, documents and keys, SQL, import, export, copies by plan. |
+| [Importer](https://github.com/bloxent/importer) | Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end. |
+| [Alerts](https://github.com/bloxent/alerts) | Hear at once when something happens to your server: on Zrzur, by email or at an address of your own. |
+| [Hooks](https://github.com/bloxent/hooks) | Signed messages to an address of your own for everything that happens on the panel, and an honest address that says whether everything is well. |
+| [Apps](https://github.com/bloxent/apps) | For bots, websites and programs: code from Git, settings, packages, start file, and why it stopped. |
 
 ### Minecraft
 
 | | What it does |
 |---|---|
-| [Versions](https://github.com/byteprinthq/versions) | Change the software and the version of a Minecraft server in a few clicks, and go back if it goes wrong. |
-| [Worlds](https://github.com/byteprinthq/worlds) | See, switch, make, copy, download, upload and clean up the worlds of a Minecraft server, with a way back. |
-| [Players](https://github.com/byteprinthq/players) | See and look after the people on a game server: who is on, kick and ban, notes and history. Minecraft and 19 more. |
-| [Market](https://github.com/byteprinthq/market) | Find, install, update and remove plugins, mods, modpacks, data packs and resource packs for a server. |
-| [Network](https://github.com/byteprinthq/network) | Connect your Minecraft servers behind one Velocity or BungeeCord proxy without editing a file by hand. If you remove it while it is switched on, nothing of it stays. |
-| [Server List](https://github.com/byteprinthq/motd) | What people read in their Minecraft server list while your server is off, starts, is stopped for work, installs or is suspended. Joining can wake it. |
+| [Versions](https://github.com/bloxent/versions) | Change the software and the version of a Minecraft server in a few clicks, and go back if it goes wrong. |
+| [Worlds](https://github.com/bloxent/worlds) | See, switch, make, copy, download, upload and clean up the worlds of a Minecraft server, with a way back. |
+| [Players](https://github.com/bloxent/players) | Minecraft player manager: who is on, kick, ban, teleport, inventory viewer, health and statistics. 19 more games. |
+| [Market](https://github.com/bloxent/market) | Find, install, update and remove plugins, mods, modpacks, data packs and resource packs, let Bedrock players in, and look after the add-ons of a Bedrock server. |
+| [Lag](https://github.com/bloxent/lag) | Why a Minecraft server is slow and what to do: the causes with their evidence, speed settings with a way back, and the last slow moments. |
+| [Network](https://github.com/bloxent/network) | Connect your Minecraft servers behind one Velocity or BungeeCord proxy without editing a file by hand. If you remove it while it is switched on, nothing of it stays. |
+| [Server List](https://github.com/bloxent/motd) | What people read in their Minecraft server list while your server is off, starts, is stopped for work, installs or is suspended. Joining can wake it. |
 
 ### Other games
 
 | | What it does |
 |---|---|
-| [Tools for ARK](https://github.com/byteprinthq/arktools) | Map, mods, rates, players, wipes and clusters for ARK: Survival Evolved and Ascended servers. |
-| [Tools for FiveM](https://github.com/byteprinthq/cfxtools) | Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand. |
-| [Factorio](https://github.com/byteprinthq/factorio) |  |
-| [Tools for Rust](https://github.com/byteprinthq/rusttools) | Wipes by plan and at once, plugins, settings, people and quick actions for Rust servers. |
-| [Palworld](https://github.com/byteprinthq/palworld) |  |
-| [Tools for Satisfactory](https://github.com/byteprinthq/satisfactorytools) | Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API. |
-| [Terraria](https://github.com/byteprinthq/terraria) | Everything a Terraria server needs in one place: settings as forms, players and bans, worlds with a way back, mods and plugins, versions and events. |
-| [Tools for Project Zomboid](https://github.com/byteprinthq/zomboidtools) | Workshop mods in step, sandbox rules as a form, people, world resets with a way back and restarts for Project Zomboid servers. |
+| [Tools for ARK](https://github.com/bloxent/arktools) | Map, mods, rates, players, wipes and clusters for ARK: Survival Evolved and Ascended servers. |
+| [Tools for FiveM](https://github.com/bloxent/cfxtools) | Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand. |
+| [Counter-Strike 2](https://github.com/bloxent/cs2) | Maps and modes, players, settings as a form, admins, Metamod and CounterStrikeSharp with their plugins, also after an update of the game. |
+| [Don't Starve Together](https://github.com/bloxent/dontstarve) | World settings as a form, the surface and the caves, players and bans, Workshop mods, going back in time and planned restarts. |
+| [Factorio](https://github.com/bloxent/factorio) | Settings as a form, new maps with a real preview, saves with a way back, players, mods, versions and planned restarts. |
+| [Garry's Mod](https://github.com/bloxent/garrysmod) | Workshop addons and what players download, Lua errors by addon, settings, maps, players and bans, ULX admins and planned restarts. |
+| [Tools for Rust](https://github.com/bloxent/rusttools) | The control desk of a Rust server: wipes, updates, people, plugins, figures and settings. |
+| [Palworld](https://github.com/bloxent/palworld) | Every setting as a form, players and bans, worlds with a way back, a watch on memory, planned restarts, weekend events and updates. |
+| [Tools for Satisfactory](https://github.com/bloxent/satisfactorytools) | Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API. |
+| [7 Days to Die](https://github.com/bloxent/sevendays) | Every setting as a form, players and bans, saved games with a way back, new worlds, mods, and restarts that stay clear of the blood moon. |
+| [Terraria](https://github.com/bloxent/terraria) | Everything a Terraria server needs in one place: settings as forms, players and bans, worlds with a way back, mods and plugins, versions and events. |
+| [Valheim](https://github.com/bloxent/valheim) | Settings and world modifiers as a form, the join code, players, worlds with a way back, mods from Thunderstore and planned restarts. |
+| [Tools for Project Zomboid](https://github.com/bloxent/zomboidtools) | Workshop mods in step, sandbox rules as a form, people, world resets with a way back and restarts for Project Zomboid servers. |
 
 ### Sign-in and people
 
 | | What it does |
 |---|---|
-| [Sign-in](https://github.com/byteprinthq/signin) | People sign in to the panel with an account they already have: Zrzur, Google, GitHub or your own OpenID Connect or OAuth 2 provider. |
-| [Sign-up](https://github.com/byteprinthq/signup) | People make their own account: openly, with an invite, from certain e-mail domains, or after an administrator has agreed. |
-| [Staff](https://github.com/byteprinthq/staff) | Your helpers get exactly the rights they need, and not one more. Everything they do is written down. |
-| [Support](https://github.com/byteprinthq/support) | People ask for help inside the panel, and your team answers there, without a second program. |
-| [News](https://github.com/byteprinthq/news) | Tell people about news, planned work and trouble where they look anyway, and show guests on a status page whether a node answers. |
-| [Pages](https://github.com/byteprinthq/pages) | Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it. |
-| [Zrzur Bot](https://github.com/byteprinthq/zrzurbot) | Look after your game servers from your Zrzur chat server: commands, buttons, live cards and messages when something goes wrong. |
-| [Bot Studio](https://github.com/byteprinthq/botstudio) | Build and host bots for Zrzur: from the token to online in a few steps, ready modules with forms, and every error in plain words. |
-| [Helper](https://github.com/byteprinthq/helper) | Ask why your server does not start and get an answer that fits it. Repairs are shown first and happen only when you press. |
+| [Sign-in](https://github.com/bloxent/signin) | People sign in to the panel with an account they already have: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam or your own OpenID Connect or OAuth 2 provider. |
+| [Sign-up](https://github.com/bloxent/signup) | People make their own account: openly, with an invite, from certain e-mail domains, or after an administrator has agreed. |
+| [Staff](https://github.com/bloxent/staff) | Your helpers get exactly the rights they need, and not one more. Everything they do is written down. |
+| [Support](https://github.com/bloxent/support) | People ask for help inside the panel, and your team answers there, without a second program. |
+| [News](https://github.com/bloxent/news) | Tell people about news, planned work and trouble where they look anyway, and show guests on a status page what answers: nodes, websites, ports and game servers. |
+| [Pages](https://github.com/bloxent/pages) | Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it. |
+| [Zrzur Bot](https://github.com/bloxent/zrzurbot) | Look after your game servers from your Zrzur chat server: commands, buttons, live cards and messages when something goes wrong. |
+| [Bot Studio](https://github.com/bloxent/botstudio) | Build and host bots for Zrzur: from the token to online in a few steps, ready modules with forms, and every error in plain words. |
+| [Helper](https://github.com/bloxent/helper) | Ask why your server does not start and get an answer that fits it. Repairs are shown first and happen only when you press. |
+| [AI access](https://github.com/bloxent/aiaccess) | Claude Code or another AI program works on your servers, with your rights, a level you choose and a list of every step. |
 
 ### For hosts
 
 | | What it does |
 |---|---|
-| [Plans](https://github.com/byteprinthq/plans) | Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before. |
-| [Fleet](https://github.com/byteprinthq/fleet) | Administrators work on many servers at once: move, resize, start, stop, suspend, with a plan first and a way back. |
-| [Insights](https://github.com/byteprinthq/insights) | What servers and nodes used over hours, days and weeks, and what follows from it. |
-| [Splitter](https://github.com/byteprinthq/splitter) | People make smaller servers out of one server and share its memory, processor and disk among them, never more than it was given. |
-| [Subdomains](https://github.com/byteprinthq/subdomains) | Players join at survival.example.com instead of an address with a port. People choose the name, the DNS records look after themselves. |
-| [Web Domains](https://github.com/byteprinthq/proxy) | A map, shop or website of a server gets its own https address. People point their domain to the node, the certificate comes by itself. |
-| [Switch Game](https://github.com/byteprinthq/eggs) | Use the same server for another game, and come back to the one before. |
-| [Game Library](https://github.com/byteprinthq/library) | Well-known games, ready made: add one with a press instead of hunting for egg files. |
-| [Scanner](https://github.com/byteprinthq/scanner) | Finds harmful files on game servers early, says how sure it is and what to do. |
-| [Node](https://github.com/byteprinthq/node) | A small program beside Wings that searches, fetches and backs up files for other extensions. |
+| [Plans](https://github.com/bloxent/plans) | Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before. |
+| [Fleet](https://github.com/bloxent/fleet) | Administrators work on many servers at once: move, resize, start, stop, suspend, with a plan first and a way back. |
+| [Insights](https://github.com/bloxent/insights) | What servers and nodes used over hours, days and weeks, and what follows from it. |
+| [Splitter](https://github.com/bloxent/splitter) | People make smaller servers out of one server and share its memory, processor and disk among them, never more than it was given. |
+| [Subdomains](https://github.com/bloxent/subdomains) | Players join at survival.example.com instead of an address with a port. People choose the name, the DNS records look after themselves. |
+| [Web Domains](https://github.com/bloxent/proxy) | A map, shop or website of a server gets its own https address. People point their domain to the node, the certificate comes by itself. |
+| [Switch Game](https://github.com/bloxent/eggs) | Use the same server for another game, and come back to the one before. |
+| [Game Library](https://github.com/bloxent/library) | Well-known games, ready made: add one with a press instead of hunting for egg files. |
+| [Scanner](https://github.com/bloxent/scanner) | Finds harmful files on game servers early, says how sure it is and what to do. |
+| [Node](https://github.com/bloxent/node) | A small program beside Wings that searches, fetches and backs up files for other extensions. |
 
 ### Look and language
 
 | | What it does |
 |---|---|
-| [Roost](https://github.com/byteprinthq/roost) | Every server is a world of its own. A game look for the whole panel, with every colour in your hands. |
-| [Seasons](https://github.com/byteprinthq/seasons) | Dress your panel for Ramadan, both Eids, Christmas, New Year and 25 more celebrations, or for the season. The right days come by themselves, and everybody can switch it off. |
-| [Languages](https://github.com/byteprinthq/languages) | The whole panel in seven languages, right to left for Arabic, and every text yours to change. |
+| [Roost](https://github.com/bloxent/roost) | Every server is a world of its own. A game look for the whole panel, with every colour in your hands. |
+| [Seasons](https://github.com/bloxent/seasons) | Dress your panel for Ramadan, both Eids, Christmas, New Year and 25 more celebrations, or for the season. The right days come by themselves, and everybody can switch it off. |
+| [Languages](https://github.com/bloxent/languages) | The whole panel in seven languages, right to left for Arabic, and every text yours to change. |
 
-## Who builds Byteprint
+## Build your own
 
-Byteprint is a volunteer project, like [Zrzur](https://zrzur.com), the open-source chat platform it comes from. It was started in December 2026 by the founder of Zrzur, who works on both alongside school and pays the costs personally. It belongs to [zrzur.com](https://zrzur.com). There is no company behind it, no salary and no full-time team.
+    blx lab
+    blx init my-extension
+    cd my-extension
+    blx dev --lab
+
+`blx lab` starts a practice panel in Docker, `blx init` writes the first files, and `blx dev --lab` puts every save on that panel. `blx package` makes one file to share, and others install it with `blx` or in the panel itself.
+
+- [Your first extension, step by step](https://github.com/bloxent/bloxent/blob/main/docs/first-extension.md): a table, an API, a server page and an admin page
+- [Starter](https://github.com/bloxent/starter): a small complete extension in seven languages, to copy. It is MIT, what you build from it is yours
+- `blx create my-extension` starts one written directly for the panel, and `blx create my-look --template theme` a theme: [for the panel](https://github.com/bloxent/bloxent/blob/main/docs/developers.md), [themes](https://github.com/bloxent/bloxent/blob/main/docs/themes.md)
+
+## Who builds Bloxent
+
+Bloxent is a volunteer project, like [Zrzur](https://zrzur.com), the open-source chat platform it comes from. It was started in December 2026 by the founder of Zrzur, who works on both alongside school and pays the costs personally. It belongs to [zrzur.com](https://zrzur.com). There is no company behind it, no salary and no full-time team.
 
 What this means for you:
 
@@ -158,35 +196,59 @@ Thank you to everyone who tries it, reports a problem, corrects a translation or
 
 ## Take part
 
-- **Something does not work?** Open an issue in the repository it belongs to. `byp doctor` tells you what to write.
-- **Found a security problem?** Do not open an issue. Follow the [security policy](https://github.com/byteprinthq/.github/blob/main/SECURITY.md).
-- **Want to change something?** Read the [guide](https://github.com/byteprinthq/.github/blob/main/CONTRIBUTING.md) first.
+- **Something does not work?** Open an issue in the repository it belongs to. `blx doctor` tells you what to write.
+- **Found a security problem?** Do not open an issue. Follow the [security policy](https://github.com/bloxent/.github/blob/main/SECURITY.md).
+- **Want to change something?** Read the [guide](https://github.com/bloxent/.github/blob/main/CONTRIBUTING.md) first.
 - **Want to talk?** Join the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
 
-Everything here belongs to [Zrzur](https://zrzur.com) and comes under its licence, [PolyForm Perimeter 1.0.0](https://github.com/byteprinthq/byteprint/blob/main/LICENSE). You may use Byteprint for free, also on a panel you earn money with, read all of the code and change it for yourself. You may not sell it, sell a changed version, or offer something in its place. The [starter](https://github.com/byteprinthq/starter) is MIT: what you build with it is yours.
+Everything here belongs to [Zrzur](https://zrzur.com) and comes under its licence, [PolyForm Perimeter 1.0.0](https://github.com/bloxent/bloxent/blob/main/LICENSE). You may use Bloxent for free, also on a panel you earn money with, read all of the code and change it for yourself. You may not sell it, sell a changed version, or offer something in its place. The [starter](https://github.com/bloxent/starter) is MIT: what you build with it is yours.
 
-Byteprint is an independent project. It is not made or supported by the Pterodactyl project.
+Bloxent is an independent project. It is not made or supported by the Pterodactyl project.
 
 ## بالعربية
 
 <div dir="rtl" align="right">
 
-### ما هو بايت‌برنت
+### ما هو Bloxent
 
-بايت‌برنت يضيف إلى لوحة **Pterodactyl v2** ما ينقصها، ويزيله متى أردت. أمر واحد هو <code>byp</code> يثبّت الإضافة، ثم يفحص لوحتك، ويعيد كل شيء كما كان إن توقفت اللوحة عن الاستجابة.
+**إضافات ومظهر جديد للوحة Pterodactyl v2. تُثبَّت بأمر واحد، ويُتراجع عنها بأمر آخر.** مشروع تطوعي من Zrzur.
 
-- إضافات للملفات والعوالم والنسخ الاحتياطية واللاعبين والنطاقات والتذاكر وغيرها، ولكل منها صفحة وصور
-- مظهر كامل جديد اسمه Roost، مع استوديو تضغط فيه على أي جزء من اللوحة وتغيّره
-- نقطة رجوع قبل كل تغيير
-- سبع لغات، والعربية من اليمين إلى اليسار في كل صفحة
+هناك 57 إضافة للعوالم واللاعبين والمودات والنسخ الاحتياطي وغيرها، وتعمل كلها داخل اللوحة نفسها في المتصفح.
 
-وهو مجاني، بلا أجزاء مدفوعة ولا إعلانات ولا تتبّع.
+- **للعبتك:** إضافات ماينكرافت ومودات وإصدارات وعوالم، وصفحات خاصة بألعاب Rust وARK وFiveM وPalworld وValheim وTerraria وCounter-Strike 2 وغيرها
+- **لكل خادم:** نسخ احتياطي، وسلة للملفات المحذوفة، وسجلات تقول لماذا لا يعمل الخادم، وتنبيهات، وقواعد بيانات، وإعادة تشغيل مجدولة
+- **لصاحب اللوحة:** تذاكر دعم، وأدوار للفريق، ونطاقات فرعية، وصفحة حالة، وإحصاءات، وأوامر على خوادم كثيرة دفعة واحدة
+- **Roost** هو المظهر الجديد: كل خادم فيه عالم قائم بذاته، وفي الاستوديو تضغط على أي جزء من اللوحة وتغيّره
+- **<code>blx</code>** هي الأداة: سطر واحد يثبّت، والأمر <code>blx undo</code> يتراجع
 
-### من يبني بايت‌برنت
+كل إضافة بسبع لغات، والعربية فيها من اليمين إلى اليسار. لا إعلانات ولا تتبّع.
 
-بايت‌برنت مشروع تطوعي مثل [زرزور](https://zrzur.com)، منصة المحادثة مفتوحة المصدر التي خرج منها. بدأه مؤسس زرزور في ديسمبر 2026، ويعمل على المشروعين إلى جانب دراسته، ويتحمّل التكاليف شخصيًا. لا تقف خلفه شركة ولا فريق متفرغ، ولا راتب فيه.
+### لماذا اسمه Bloxent
+
+يجمع الاسم بين كلمتين إنجليزيتين: *blox* أي المكعبات، و*extent* أي المدى الذي يصل إليه الشيء. لوحتك هي الأساس، وكل إضافة مكعب تضعه عليها، وتمتد اللوحة بقدر ما تبني. والشعار يعرض ذلك: ثلاثة مكعبات في مكانها، والرابع يصل الآن. ويمكن أن يخرج المكعب أيضًا بالأمر <code>blx undo</code>، فتعود اللوحة كما كانت.
+
+### طريقتان للتثبيت
+
+كل إضافة هنا إضافة عادية في نظام الإضافات الخاص بلوحة Pterodactyl نفسها، فتستطيع تثبيتها بأداتنا أو دونها.
+
+- **دون أداتنا:** نزّل ملف <code>.pteroext</code> من إصدارات الإضافة، ثم افتح في اللوحة Admin ثم Extensions ثم Install، واختر الملف، وضع علامة على Enable after install.
+- **بأداة <code>blx</code> أو بصفحة Bloxent داخل اللوحة:** سطر واحد أو ضغطة واحدة، وتصلك التحديثات. تفحص <code>blx</code> اللوحة بعد التثبيت، فإن لم تستجب عاد كل شيء كما كان. أما الصفحة فتفحص هل تبدأ الإضافة، والتحديث الذي لا يبدأ يعود إلى الإصدار السابق.
+
+تحتاج أربع إضافات، وهي Backups وServer List وScanner وWeb Domains، إلى إضافتنا Node أيضًا وإلى برنامجها الصغير على جهاز خوادم الألعاب. تجلب <code>blx</code> إضافة Node معها، أما يدويًا فثبّتها أولًا.
+
+تستخدم الإضافات أجزاء اللوحة نفسها وألوانها، لذلك تتشابه في تصميمها وتعمل مع مظهر اللوحة الأصلي كما تعمل مع Roost.
+
+سطر الأداة، وتجده أيضًا في قسم [Install](#install)، يجلب في المرة الأولى كل الإضافات ومظهر Roost، والأمر <code>blx undo</code> يتراجع عن ذلك كله.
+
+### ابنِ إضافتك
+
+الأمر <code>blx lab</code> يشغّل لوحة للتجربة في Docker، والأمر <code>blx init my-extension</code> يكتب الملفات الأولى، والأمر <code>blx dev --lab</code> يعرض على تلك اللوحة كل ما تحفظه. وفي [Starter](https://github.com/bloxent/starter) إضافة صغيرة كاملة تنسخها وتبدأ منها، و[الدليل خطوة بخطوة](https://github.com/bloxent/bloxent/blob/main/docs/first-extension.md) بالإنجليزية.
+
+### من يبني Bloxent
+
+Bloxent مشروع تطوعي مثل [زرزور](https://zrzur.com)، منصة المحادثة مفتوحة المصدر التي خرج منها. بدأه مؤسس زرزور في ديسمبر 2026، ويعمل على المشروعين إلى جانب دراسته، ويتحمّل التكاليف شخصيًا. لا تقف خلفه شركة ولا فريق متفرغ، ولا راتب فيه.
 
 لذلك قد يتأخر أحيانًا تحديث أو إصلاح أو رد، لكننا نقرأ كل بلاغ. ولا نعد بمواعيد لا نستطيع الوفاء بها، ونكتب بوضوح ما لم نجرّبه بعد.
 
