@@ -7,7 +7,7 @@
   <a href="https://bloxent.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/bloxent">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">61 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">63 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
@@ -16,7 +16,7 @@
 
 **Extensions and a new look for Pterodactyl v2. Installed with one command, undone with another.** A volunteer project by Zrzur.
 
-There are 61 extensions, for worlds, players, mods, backups and more. They do their work in the panel itself, in the browser.
+There are 63 extensions, for worlds, players, mods, backups and more. They do their work in the panel itself, in the browser.
 
 - **For your game:** Minecraft plugins, mods, versions and worlds, and pages of their own for Rust, ARK, FiveM, Palworld, Valheim, Terraria, Counter-Strike 2 and more
 - **For every server:** backups, a trash for deleted files, logs that say why a server does not start, alerts, databases, planned restarts
@@ -123,6 +123,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | [Don't Starve Together](https://github.com/bloxent/dontstarve) | World settings as a form, the surface and the caves, players and bans, Workshop mods, going back in time and planned restarts. |
 | [Factorio](https://github.com/bloxent/factorio) | Settings as a form, new maps with a real preview, saves with a way back, players, mods, versions and planned restarts. |
 | [Garry's Mod](https://github.com/bloxent/garrysmod) | Workshop addons and what players download, Lua errors by addon, settings, maps, players and bans, ULX admins and planned restarts. |
+| [Hytale](https://github.com/bloxent/hytale) | Settings as forms, worlds with a way back, players and their rights, mods checked against the version of the game, and planned restarts. |
 | [Tools for Rust](https://github.com/bloxent/rusttools) | The control desk of a Rust server: wipes, updates, people, plugins, figures and settings. |
 | [Palworld](https://github.com/bloxent/palworld) | Every setting as a form, players and bans, worlds with a way back, a watch on memory, planned restarts, weekend events and updates. |
 | [Tools for Satisfactory](https://github.com/bloxent/satisfactorytools) | Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API. |
@@ -154,6 +155,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 |---|---|
 | [Plans](https://github.com/bloxent/plans) | Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before. |
 | [Creator](https://github.com/bloxent/creator) | People make their own servers within the share you give them. Only what runs counts, if you like: five servers may be kept, and those that fit may run. |
+| [Reseller](https://github.com/bloxent/reseller) | Customers of yours sell servers to customers of their own, inside a share you give them, under a name, a logo, colours and an address of their own. |
 | [Fleet](https://github.com/bloxent/fleet) | Administrators work on many servers at once: move, resize, start, stop, suspend, with a plan first and a way back. |
 | [Insights](https://github.com/bloxent/insights) | What servers and nodes used over hours, days and weeks, and what follows from it. |
 | [Splitter](https://github.com/bloxent/splitter) | People make smaller servers out of one server and share its memory, processor and disk among them, never more than it was given. |
@@ -219,7 +221,7 @@ Bloxent is an independent project. It is not made or supported by the Pterodacty
 
 **إضافات ومظهر جديد للوحة Pterodactyl v2. تُثبَّت بأمر واحد، ويُتراجع عنها بأمر آخر.** مشروع تطوعي من Zrzur.
 
-هناك 61 إضافة للعوالم واللاعبين والمودات والنسخ الاحتياطي وغيرها، وتعمل كلها داخل اللوحة نفسها في المتصفح.
+هناك 63 إضافة للعوالم واللاعبين والمودات والنسخ الاحتياطي وغيرها، وتعمل كلها داخل اللوحة نفسها في المتصفح.
 
 - **للعبتك:** إضافات ماينكرافت ومودات وإصدارات وعوالم، وصفحات خاصة بألعاب Rust وARK وFiveM وPalworld وValheim وTerraria وCounter-Strike 2 وغيرها
 - **لكل خادم:** نسخ احتياطي، وسلة للملفات المحذوفة، وسجلات تقول لماذا لا يعمل الخادم، وتنبيهات، وقواعد بيانات، وإعادة تشغيل مجدولة
