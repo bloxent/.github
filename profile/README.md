@@ -7,7 +7,7 @@
   <a href="https://bloxent.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/bloxent">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">59 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">61 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
@@ -16,7 +16,7 @@
 
 **Extensions and a new look for Pterodactyl v2. Installed with one command, undone with another.** A volunteer project by Zrzur.
 
-There are 59 extensions, for worlds, players, mods, backups and more. They do their work in the panel itself, in the browser.
+There are 61 extensions, for worlds, players, mods, backups and more. They do their work in the panel itself, in the browser.
 
 - **For your game:** Minecraft plugins, mods, versions and worlds, and pages of their own for Rust, ARK, FiveM, Palworld, Valheim, Terraria, Counter-Strike 2 and more
 - **For every server:** backups, a trash for deleted files, logs that say why a server does not start, alerts, databases, planned restarts
@@ -140,6 +140,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | [Staff](https://github.com/bloxent/staff) | Your helpers get exactly the rights they need, and not one more. Everything they do is written down. |
 | [Support](https://github.com/bloxent/support) | People ask for help inside the panel, and your team answers there, without a second program. |
 | [Mail](https://github.com/bloxent/mail) | The panel's letters in your own words and look, written like a letter. Letters to all or some people, sent in small steps, and a list of what went out and what failed. |
+| [Teams](https://github.com/bloxent/teams) | Draw a line from a team to a group of servers, and everybody in it has the right rights. A key lets a guest in for a while, and ends by itself. |
 | [News](https://github.com/bloxent/news) | Tell people about news, planned work and trouble where they look anyway, and show guests on a status page what answers: nodes, websites, ports and game servers. |
 | [Pages](https://github.com/bloxent/pages) | Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it. |
 | [Zrzur Bot](https://github.com/bloxent/zrzurbot) | Look after your game servers from your Zrzur chat server: commands, buttons, live cards and messages when something goes wrong. |
@@ -159,6 +160,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | [Subdomains](https://github.com/bloxent/subdomains) | Players join at survival.example.com instead of an address with a port. People choose the name, the DNS records look after themselves. |
 | [Web Domains](https://github.com/bloxent/proxy) | A map, shop or website of a server gets its own https address. People point their domain to the node, the certificate comes by itself. |
 | [Switch Game](https://github.com/bloxent/eggs) | Use the same server for another game, and come back to the one before. |
+| [Startup](https://github.com/bloxent/startup) | The start command in blocks. Each one says what it does and what is wrong with it. Try a change, and what worked comes back by itself. |
 | [Game Library](https://github.com/bloxent/library) | Well-known games, ready made: add one with a press instead of hunting for egg files. |
 | [Scanner](https://github.com/bloxent/scanner) | Finds harmful files on game servers early, says how sure it is and what to do. |
 | [Node](https://github.com/bloxent/node) | A small program beside Wings that searches, fetches and backs up files for other extensions. |
@@ -217,7 +219,7 @@ Bloxent is an independent project. It is not made or supported by the Pterodacty
 
 **إضافات ومظهر جديد للوحة Pterodactyl v2. تُثبَّت بأمر واحد، ويُتراجع عنها بأمر آخر.** مشروع تطوعي من Zrzur.
 
-هناك 59 إضافة للعوالم واللاعبين والمودات والنسخ الاحتياطي وغيرها، وتعمل كلها داخل اللوحة نفسها في المتصفح.
+هناك 61 إضافة للعوالم واللاعبين والمودات والنسخ الاحتياطي وغيرها، وتعمل كلها داخل اللوحة نفسها في المتصفح.
 
 - **للعبتك:** إضافات ماينكرافت ومودات وإصدارات وعوالم، وصفحات خاصة بألعاب Rust وARK وFiveM وPalworld وValheim وTerraria وCounter-Strike 2 وغيرها
 - **لكل خادم:** نسخ احتياطي، وسلة للملفات المحذوفة، وسجلات تقول لماذا لا يعمل الخادم، وتنبيهات، وقواعد بيانات، وإعادة تشغيل مجدولة
