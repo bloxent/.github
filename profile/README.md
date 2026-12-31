@@ -83,7 +83,7 @@ Right to left in Arabic, and made for the phone too:
   <a href="https://bloxent.github.io/paymenter/"><img src="https://github.com/bloxent/.github/raw/main/profile/banner-shop.png" alt="A shop with Paymenter in the look of the panel, on a computer and a phone" width="100%"></a>
 </p>
 
-You sell with [Paymenter](https://paymenter.org)? There are 31 extensions for it, with the same words and the same care:
+You sell with [Paymenter](https://paymenter.org)? There are 32 extensions for it, with the same words and the same care:
 
     curl -fsSL https://github.com/bloxent/bloxent/releases/latest/download/install.sh | sh -s -- --shop
 
@@ -120,6 +120,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 31 extensions for it
 | [Rules](https://github.com/bloxent/paymenter-rules) | When this happens, then do that: letters, tickets, credit and signed messages to other programs, without a line of code. |
 | [Services](https://github.com/bloxent/paymenter-services) | Pause a service, pay ahead, all bills on one day, friends in a service, and why people leave. |
 | [Status](https://github.com/bloxent/paymenter-status) | A page that says what works: looks by itself every minute, planned work, news for those it concerns, and a closed sign for your shop. |
+| [Steps](https://github.com/bloxent/paymenter-steps) | Work you do by hand, step by step: customers follow it like a parcel, give what you need, and say yes to the result. |
 | [Stock](https://github.com/bloxent/paymenter-stock) | A waiting list that keeps the next open place, products that share what a machine has, and rules for who may order how much. |
 | [Trials](https://github.com/bloxent/paymenter-trials) | Let people try a server before they pay, or give away small ones that are renewed by hand. |
 | [Words](https://github.com/bloxent/paymenter-words) | Every word of your shop in your own way, in every language. Fills what Paymenter leaves in English, and brings Russian. |
@@ -286,7 +287,7 @@ Bloxent is an independent project. It is not made or supported by the Pterodacty
   <a href="https://bloxent.github.io/ar/paymenter/"><img src="https://github.com/bloxent/.github/raw/main/profile/banner-shop.png" alt="متجر Paymenter بمظهر اللوحة على الحاسوب والهاتف" width="100%"></a>
 </p>
 
-إن كنت تبيع عبر [Paymenter](https://paymenter.org) فهناك 31 إضافة له: تصميم Roost نفسه للمتجر واللوحة، وتسجيل دخول واحد، وخادم يُنشأ عند الدفع، وفواتير وتحويل بنكي ونطاقات وغيرها. تعدّل كل صفحة وأنت تراها، بلا تعديل ملفات. لم نجرّب مدفوعات حقيقية ولا حسابات حقيقية لدى مسجّلي النطاقات، ويذكر README كل إضافة ذلك.
+إن كنت تبيع عبر [Paymenter](https://paymenter.org) فهناك 32 إضافة له: تصميم Roost نفسه للمتجر واللوحة، وتسجيل دخول واحد، وخادم يُنشأ عند الدفع، وفواتير وتحويل بنكي ونطاقات وغيرها. تعدّل كل صفحة وأنت تراها، بلا تعديل ملفات. لم نجرّب مدفوعات حقيقية ولا حسابات حقيقية لدى مسجّلي النطاقات، ويذكر README كل إضافة ذلك.
 
 ### لماذا اسمه Bloxent
 
