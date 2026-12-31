@@ -7,16 +7,16 @@
   <a href="https://bloxent.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/bloxent">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">63 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">64 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/bloxent/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
 
 ## What Bloxent is
 
-**Extensions and a new look for Pterodactyl v2. Installed with one command, undone with another.** A volunteer project by Zrzur.
+**Extensions and a new look for Pterodactyl v2 and for Paymenter. Installed with one command, undone with another.** A volunteer project by Zrzur.
 
-There are 63 extensions, for worlds, players, mods, backups and more. They do their work in the panel itself, in the browser.
+There are 64 extensions, for worlds, players, mods, backups and more. They do their work in the panel itself, in the browser.
 
 - **For your game:** Minecraft plugins, mods, versions and worlds, and pages of their own for Rust, ARK, FiveM, Palworld, Valheim, Terraria, Counter-Strike 2 and more
 - **For every server:** backups, a trash for deleted files, logs that say why a server does not start, alerts, databases, planned restarts
@@ -77,6 +77,52 @@ Right to left in Arabic, and made for the phone too:
 
 <p align="center"><a href="https://github.com/bloxent/roost"><img src="https://github.com/bloxent/roost/raw/main/art/arabic.webp" alt="The servers in Arabic, from right to left" width="68%"></a> <a href="https://github.com/bloxent/roost"><img src="https://github.com/bloxent/roost/raw/main/art/phone.webp" alt="The servers on a phone" width="26%"></a></p>
 
+## Your shop with Paymenter
+
+<p align="center">
+  <a href="https://bloxent.github.io/paymenter/"><img src="https://github.com/bloxent/.github/raw/main/profile/banner-shop.png" alt="A shop with Paymenter in the look of the panel, on a computer and a phone" width="100%"></a>
+</p>
+
+You sell with [Paymenter](https://paymenter.org)? There are 29 extensions for it, with the same words and the same care:
+
+    curl -fsSL https://github.com/bloxent/bloxent/releases/latest/download/install.sh | sh -s -- --shop
+
+- **One design.** Roost dresses the shop too: choose one of 50, and shop and panel wear it. Change any page by looking at it, no file is edited
+- **One sign-in,** and the server is made when it is paid. [Bridge](https://github.com/bloxent/paymenter-bridge) joins the two
+- **New.** Real payments and real accounts at registrars or machine hosts were not tried. The README of each says exactly what was
+
+| | |
+|---|---|
+| [Answers](https://github.com/bloxent/paymenter-answers) | Customers ask in their own words and get the answer from your own pages. And you see what nobody could answer. |
+| [Backups](https://github.com/bloxent/paymenter-backups) | The whole shop in one encrypted file: database and files, read back after every backup, sent away, and brought back with one command. |
+| [Bank transfer](https://github.com/bloxent/paymenter-bank) | Bills paid by transfer: a reference banks can check, a code for the banking app, and statements that pay the bills by themselves. |
+| [Bloxent](https://github.com/bloxent/paymenter-bloxent) | All extensions of Bloxent on one page: put in, update and take back with one press. What does not work goes back by itself. |
+| [Bridge](https://github.com/bloxent/paymenter-bridge) | Your shop and your Pterodactyl panel as one: buying makes the server, one sign-in for both, and customers run their server from the shop. |
+| [BTCPay](https://github.com/bloxent/paymenter-btcpay) | Bitcoin and Lightning over your own BTCPay Server. The money goes straight to your wallet, and nobody stands in between. |
+| [Credit](https://github.com/bloxent/paymenter-credit) | A wallet for your customers: history, bonus for topping up, gift cards and points. |
+| [Datalix](https://github.com/bloxent/paymenter-datalix) | Sell servers, game servers, storage and Nextcloud of Datalix under your own name. |
+| [Domains](https://github.com/bloxent/paymenter-domains) | Sell domains, move them here, and point them at a game server with one click. |
+| [Downloads](https://github.com/bloxent/paymenter-downloads) | Sell files with versions, keys from a list and licenses for your own programs, with a signed answer to whoever asks. |
+| [Friends](https://github.com/bloxent/paymenter-friends) | Customers invite friends and both get something. Partners with terms of their own can ask for money instead of credit. |
+| [Guard](https://github.com/bloxent/paymenter-guard) | A second step by letter, signing in by a link, blocks, orders that look wrong, and the data of your customers in their own hands. |
+| [Insights](https://github.com/bloxent/paymenter-insights) | What comes in, what is still open, what comes in every month, who may leave and why others did. |
+| [Invoices](https://github.com/bloxent/paymenter-invoices) | Four designs for invoices, readable in Arabic too, several bills paid as one, notes, and lists for the bookkeeping. |
+| [Letters](https://github.com/bloxent/paymenter-letters) | News by e-mail, reminders and letters that go out by themselves, in one look with everything your shop sends. |
+| [Machines](https://github.com/bloxent/paymenter-machines) | Sell whole servers: on your own Proxmox nodes, at Hetzner Cloud or at DigitalOcean. |
+| [Offers](https://github.com/bloxent/paymenter-offers) | Sales that apply by themselves, coupons by link, prices for groups, suggestions in the cart and planned prices. |
+| [Pages](https://github.com/bloxent/paymenter-pages) | Build pages, a blog and help pages from parts, order the menu and the footer, and be found by search engines. |
+| [Prices](https://github.com/bloxent/paymenter-prices) | What each way of paying costs, passed on or given back, and many prices changed at once with one press to undo it. |
+| [Regions](https://github.com/bloxent/paymenter-regions) | Money, language, tax and terms by country, with VAT numbers checked at the register of the EU. |
+| [Reviews](https://github.com/bloxent/paymenter-reviews) | What people who paid say about your products, with your answers. Honest: a bad opinion is no reason to hide one. |
+| [Roost](https://github.com/bloxent/roost) | One design for your shop and your panel. Choose it once, both wear it. |
+| [Rules](https://github.com/bloxent/paymenter-rules) | When this happens, then do that: letters, tickets, credit and signed messages to other programs, without a line of code. |
+| [Services](https://github.com/bloxent/paymenter-services) | Pause a service, pay ahead, all bills on one day, friends in a service, and why people leave. |
+| [Status](https://github.com/bloxent/paymenter-status) | A page that says what works: looks by itself every minute, planned work, news for those it concerns, and a closed sign for your shop. |
+| [Stock](https://github.com/bloxent/paymenter-stock) | A waiting list that keeps the next open place, products that share what a machine has, and rules for who may order how much. |
+| [Trials](https://github.com/bloxent/paymenter-trials) | Let people try a server before they pay, or give away small ones that are renewed by hand. |
+| [Words](https://github.com/bloxent/paymenter-words) | Every word of your shop in your own way, in every language. Fills what Paymenter leaves in English, and brings Russian. |
+| [Zrzur Bot](https://github.com/bloxent/paymenter-zrzur) | Your shop in your Zrzur server: roles for customers, news for the team, bills and tickets answered in the chat. |
+
 ## Extensions
 
 Each has a repository with a picture of every feature, what it needs, and what it cannot do. They are built from the panel's own parts and colours, so they share one design and work with the look the panel comes with as well as with Roost.
@@ -136,7 +182,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 
 | | What it does |
 |---|---|
-| [Sign-in](https://github.com/bloxent/signin) | People sign in to the panel with an account they already have: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam or your own OpenID Connect or OAuth 2 provider. |
+| [Sign-in](https://github.com/bloxent/signin) | People sign in to the panel with an account they already have: your shop, Zrzur, Google, GitHub, Steam and others, or your own OpenID Connect provider. |
 | [Sign-up](https://github.com/bloxent/signup) | People make their own account: openly, with an invite, from certain e-mail domains, or after an administrator has agreed. |
 | [Staff](https://github.com/bloxent/staff) | Your helpers get exactly the rights they need, and not one more. Everything they do is written down. |
 | [Support](https://github.com/bloxent/support) | People ask for help inside the panel, and your team answers there, without a second program. |
@@ -153,6 +199,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 
 | | What it does |
 |---|---|
+| [Bridge](https://github.com/bloxent/bridge) | Your shop with Paymenter and your panel as one: people buy, their server is made, and they are in both with one sign-in. |
 | [Plans](https://github.com/bloxent/plans) | Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before. |
 | [Creator](https://github.com/bloxent/creator) | People make their own servers within the share you give them. Only what runs counts, if you like: five servers may be kept, and those that fit may run. |
 | [Reseller](https://github.com/bloxent/reseller) | Customers of yours sell servers to customers of their own, inside a share you give them, under a name, a logo, colours and an address of their own. |
@@ -221,7 +268,7 @@ Bloxent is an independent project. It is not made or supported by the Pterodacty
 
 **إضافات ومظهر جديد للوحة Pterodactyl v2. تُثبَّت بأمر واحد، ويُتراجع عنها بأمر آخر.** مشروع تطوعي من Zrzur.
 
-هناك 63 إضافة للعوالم واللاعبين والمودات والنسخ الاحتياطي وغيرها، وتعمل كلها داخل اللوحة نفسها في المتصفح.
+هناك 64 إضافة للعوالم واللاعبين والمودات والنسخ الاحتياطي وغيرها، وتعمل كلها داخل اللوحة نفسها في المتصفح.
 
 - **للعبتك:** إضافات ماينكرافت ومودات وإصدارات وعوالم، وصفحات خاصة بألعاب Rust وARK وFiveM وPalworld وValheim وTerraria وCounter-Strike 2 وغيرها
 - **لكل خادم:** نسخ احتياطي، وسلة للملفات المحذوفة، وسجلات تقول لماذا لا يعمل الخادم، وتنبيهات، وقواعد بيانات، وإعادة تشغيل مجدولة
@@ -230,6 +277,14 @@ Bloxent is an independent project. It is not made or supported by the Pterodacty
 - **<code>blx</code>** هي الأداة: سطر واحد يثبّت، والأمر <code>blx undo</code> يتراجع
 
 كل إضافة بسبع لغات، والعربية فيها من اليمين إلى اليسار. لا إعلانات ولا تتبّع.
+
+### متجرك مع Paymenter
+
+<p align="center">
+  <a href="https://bloxent.github.io/ar/paymenter/"><img src="https://github.com/bloxent/.github/raw/main/profile/banner-shop.png" alt="متجر Paymenter بمظهر اللوحة على الحاسوب والهاتف" width="100%"></a>
+</p>
+
+إن كنت تبيع عبر [Paymenter](https://paymenter.org) فهناك 29 إضافة له: تصميم Roost نفسه للمتجر واللوحة، وتسجيل دخول واحد، وخادم يُنشأ عند الدفع، وفواتير وتحويل بنكي ونطاقات وغيرها. تعدّل كل صفحة وأنت تراها، بلا تعديل ملفات. لم نجرّب مدفوعات حقيقية ولا حسابات حقيقية لدى مسجّلي النطاقات، ويذكر README كل إضافة ذلك.
 
 ### لماذا اسمه Bloxent
 
