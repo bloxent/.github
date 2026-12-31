@@ -83,7 +83,7 @@ Right to left in Arabic, and made for the phone too:
   <a href="https://bloxent.github.io/paymenter/"><img src="https://github.com/bloxent/.github/raw/main/profile/banner-shop.png" alt="A shop with Paymenter in the look of the panel, on a computer and a phone" width="100%"></a>
 </p>
 
-You sell with [Paymenter](https://paymenter.org)? There are 32 extensions for it, with the same words and the same care:
+You sell with [Paymenter](https://paymenter.org)? There are 33 extensions for it, with the same words and the same care:
 
     curl -fsSL https://github.com/bloxent/bloxent/releases/latest/download/install.sh | sh -s -- --shop
 
@@ -97,6 +97,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 32 extensions for it
 | [Backups](https://github.com/bloxent/paymenter-backups) | The whole shop in one encrypted file: database and files, read back after every backup, sent away, and brought back with one command. |
 | [Bank transfer](https://github.com/bloxent/paymenter-bank) | Bills paid by transfer: a reference banks can check, a code for the banking app, and statements that pay the bills by themselves. |
 | [Bloxent](https://github.com/bloxent/paymenter-bloxent) | All extensions of Bloxent on one page: put in, update and take back with one press. What does not work goes back by itself. |
+| [Books](https://github.com/bloxent/paymenter-books) | What your hosting costs and what is left: costs with their bills, profit for each product and each node, files for the tax adviser, DATEV and Lexware Office. |
 | [Bridge](https://github.com/bloxent/paymenter-bridge) | Your shop and your Pterodactyl panel as one: buying makes the server, one sign-in for both, and customers run their server from the shop. |
 | [BTCPay](https://github.com/bloxent/paymenter-btcpay) | Bitcoin and Lightning over your own BTCPay Server. The money goes straight to your wallet, and nobody stands in between. |
 | [Chat](https://github.com/bloxent/paymenter-chat) | Customers talk to you from every page. Your pages answer first, then your team, with cart, bills and servers of the person beside the talk. |
@@ -287,7 +288,7 @@ Bloxent is an independent project. It is not made or supported by the Pterodacty
   <a href="https://bloxent.github.io/ar/paymenter/"><img src="https://github.com/bloxent/.github/raw/main/profile/banner-shop.png" alt="متجر Paymenter بمظهر اللوحة على الحاسوب والهاتف" width="100%"></a>
 </p>
 
-إن كنت تبيع عبر [Paymenter](https://paymenter.org) فهناك 32 إضافة له: تصميم Roost نفسه للمتجر واللوحة، وتسجيل دخول واحد، وخادم يُنشأ عند الدفع، وفواتير وتحويل بنكي ونطاقات وغيرها. تعدّل كل صفحة وأنت تراها، بلا تعديل ملفات. لم نجرّب مدفوعات حقيقية ولا حسابات حقيقية لدى مسجّلي النطاقات، ويذكر README كل إضافة ذلك.
+إن كنت تبيع عبر [Paymenter](https://paymenter.org) فهناك 33 إضافة له: تصميم Roost نفسه للمتجر واللوحة، وتسجيل دخول واحد، وخادم يُنشأ عند الدفع، وفواتير وتحويل بنكي ونطاقات وغيرها. تعدّل كل صفحة وأنت تراها، بلا تعديل ملفات. لم نجرّب مدفوعات حقيقية ولا حسابات حقيقية لدى مسجّلي النطاقات، ويذكر README كل إضافة ذلك.
 
 ### لماذا اسمه Bloxent
 
