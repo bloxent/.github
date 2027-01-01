@@ -113,7 +113,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Insights](https://github.com/bloxent/paymenter-insights) | What comes in, what is still open, what comes in every month, who may leave and why others did. |
 | [Invoices](https://github.com/bloxent/paymenter-invoices) | Four designs for invoices, readable in Arabic too, several bills paid as one, notes, and lists for the bookkeeping. |
 | [Letters](https://github.com/bloxent/paymenter-letters) | News by e-mail, reminders and letters that go out by themselves, in one look with everything your shop sends. |
-| [Machines](https://github.com/bloxent/paymenter-machines) | Sell whole servers: on your own Proxmox nodes, at Hetzner Cloud, DigitalOcean or Linode. |
+| [Machines](https://github.com/bloxent/paymenter-machines) | Sell whole servers: on your own Proxmox, VirtFusion or Virtualizor, at Hetzner, OVHcloud, DigitalOcean or Linode. |
 | [Move](https://github.com/bloxent/paymenter-move) | Move into Paymenter from WHMCS, Blesta, FOSSBilling or another Paymenter: with a trial before, and one press to take it back. |
 | [Offers](https://github.com/bloxent/paymenter-offers) | Sales that apply by themselves, coupons by link, prices for groups, suggestions in the cart and planned prices. |
 | [Pages](https://github.com/bloxent/paymenter-pages) | Build pages, a blog and help pages from parts, order the menu and the footer, and be found by search engines. |
