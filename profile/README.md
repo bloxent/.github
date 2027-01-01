@@ -115,7 +115,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Letters](https://github.com/bloxent/paymenter-letters) | The letters of your shop built of parts in seven languages, news, reminders that go out by themselves, and notices by Telegram and SMS. |
 | [Machines](https://github.com/bloxent/paymenter-machines) | Sell whole servers: on your own Proxmox, VirtFusion or Virtualizor, at Hetzner, OVHcloud, DigitalOcean or Linode. |
 | [Move](https://github.com/bloxent/paymenter-move) | Move into Paymenter from WHMCS, Blesta, FOSSBilling or another Paymenter: with a trial before, and one press to take it back. |
-| [Offers](https://github.com/bloxent/paymenter-offers) | Sales that apply by themselves, coupons by link, prices for groups, suggestions in the cart and planned prices. |
+| [Offers](https://github.com/bloxent/paymenter-offers) | Sales that apply by themselves, coupons by link, a door for each day, larger plans in the cart, groups and planned prices. |
 | [Pages](https://github.com/bloxent/paymenter-pages) | Build pages, a blog, help and product pages from parts, be found by search engines, with short links, comments and a first tour. |
 | [Partners](https://github.com/bloxent/paymenter-partners) | Shops under the name of your partners: their own address, logo and design, their own prices on top of yours, and a book of what they earn. |
 | [Pay](https://github.com/bloxent/paymenter-pay) | Twenty-two payment providers in one extension, from Revolut and GoCardless to Razorpay, Mercado Pago and Midtrans. Every key is tried before the first customer sees it. |
@@ -125,7 +125,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Reviews](https://github.com/bloxent/paymenter-reviews) | What people who paid say about your products, with your answers. Honest: a bad opinion is no reason to hide one. |
 | [Roost](https://github.com/bloxent/roost) | One design for your shop and your panel. Choose it once, both wear it. |
 | [Rules](https://github.com/bloxent/paymenter-rules) | When this happens, then do that: letters, tickets, credit and signed messages to other programs, without a line of code. |
-| [Services](https://github.com/bloxent/paymenter-services) | Pause a service, pay ahead, all bills on one day, friends in a service, and why people leave. |
+| [Services](https://github.com/bloxent/paymenter-services) | Pause a service, pay ahead, all bills on one day, friends, another owner, a clock, and why people leave. |
 | [Status](https://github.com/bloxent/paymenter-status) | A page that says what works: looks by itself every minute at web pages, machines, names, certificates and programs, planned work, news for those it concerns, and a closed sign for your shop. |
 | [Steps](https://github.com/bloxent/paymenter-steps) | Work you do by hand, step by step: customers follow it like a parcel, give what you need, and say yes to the result. |
 | [Stock](https://github.com/bloxent/paymenter-stock) | A waiting list that keeps the next open place, products that share what a machine has, and rules for who may order how much. |
