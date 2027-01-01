@@ -101,7 +101,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Bridge](https://github.com/bloxent/paymenter-bridge) | Your shop and your Pterodactyl panel as one: buying makes the server, one sign-in for both, and customers run their server from the shop. |
 | [BTCPay](https://github.com/bloxent/paymenter-btcpay) | Bitcoin and Lightning over your own BTCPay Server. The money goes straight to your wallet, and nobody stands in between. |
 | [Chat](https://github.com/bloxent/paymenter-chat) | Customers talk to you from every page. Your pages answer first, then your team, with cart, bills and servers of the person beside the talk. |
-| [Credit](https://github.com/bloxent/paymenter-credit) | A wallet for your customers: history, bonus for topping up, gift cards and points. |
+| [Credit](https://github.com/bloxent/paymenter-credit) | A wallet for your customers: history, bonus, gift cards, presents, codes for time and servers, points, and pages where people pay together. |
 | [Datalix](https://github.com/bloxent/paymenter-datalix) | Sell servers, game servers, storage and Nextcloud of Datalix under your own name. |
 | [Desk](https://github.com/bloxent/paymenter-desk) | A contact page, reports that find the server they are about by themselves, and notes, labels and things to do for your team. |
 | [Domains](https://github.com/bloxent/paymenter-domains) | Sell domains, move them here, and point them at a game server with one click. |
