@@ -104,9 +104,9 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Credit](https://github.com/bloxent/paymenter-credit) | A wallet for your customers: history, bonus, gift cards, presents, codes for time and servers, points, and pages where people pay together. |
 | [Datalix](https://github.com/bloxent/paymenter-datalix) | Sell servers, game servers, storage and Nextcloud of Datalix under your own name. |
 | [Desk](https://github.com/bloxent/paymenter-desk) | A contact page, reports that find the server they are about by themselves, and notes, labels and things to do for your team. |
-| [Domains](https://github.com/bloxent/paymenter-domains) | Sell domains, move them here, and point them at a game server with one click. |
-| [Downloads](https://github.com/bloxent/paymenter-downloads) | Sell files with versions, keys from a list and licenses for your own programs, with a signed answer to whoever asks. |
-| [Friends](https://github.com/bloxent/paymenter-friends) | Customers invite friends and both get something. Partners with terms of their own can ask for money instead of credit. |
+| [Domains](https://github.com/bloxent/paymenter-domains) | Sell domains from nine registrars, move them here, point them at a game server, or into the Cloudflare of the customer. |
+| [Downloads](https://github.com/bloxent/paymenter-downloads) | Sell files with versions and the name of the buyer inside, keys from a list and licenses for your own programs, with a signed answer to whoever asks. |
+| [Friends](https://github.com/bloxent/paymenter-friends) | Customers invite friends and both get something, with steps that rise. Partners with terms of their own can ask for money instead of credit. |
 | [Guard](https://github.com/bloxent/paymenter-guard) | A second step by letter, signing in by a link, blocks, orders that look wrong, and the data of your customers in their own hands. |
 | [Hosting](https://github.com/bloxent/paymenter-hosting) | Sell websites, mail, cloud storage, VPN, voice and media: thirteen systems from cPanel to Jellyfin, with one page for your customers. |
 | [Identity](https://github.com/bloxent/paymenter-identity) | Know who orders: papers, age and company, looked at by you or by Stripe, and deleted afterwards. And sign in with the account of a company. |
