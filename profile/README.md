@@ -112,7 +112,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Identity](https://github.com/bloxent/paymenter-identity) | Know who orders: papers, age and company, looked at by you or by Stripe, and deleted afterwards. And sign in with the account of a company. |
 | [Insights](https://github.com/bloxent/paymenter-insights) | What comes in, what is still open, what comes in every month, who may leave and why others did. |
 | [Invoices](https://github.com/bloxent/paymenter-invoices) | Four designs for invoices, readable in Arabic too, several bills paid as one, notes, and lists for the bookkeeping. |
-| [Letters](https://github.com/bloxent/paymenter-letters) | News by e-mail, reminders and letters that go out by themselves, in one look with everything your shop sends. |
+| [Letters](https://github.com/bloxent/paymenter-letters) | The letters of your shop built of parts in seven languages, news, reminders that go out by themselves, and notices by Telegram and SMS. |
 | [Machines](https://github.com/bloxent/paymenter-machines) | Sell whole servers: on your own Proxmox, VirtFusion or Virtualizor, at Hetzner, OVHcloud, DigitalOcean or Linode. |
 | [Move](https://github.com/bloxent/paymenter-move) | Move into Paymenter from WHMCS, Blesta, FOSSBilling or another Paymenter: with a trial before, and one press to take it back. |
 | [Offers](https://github.com/bloxent/paymenter-offers) | Sales that apply by themselves, coupons by link, prices for groups, suggestions in the cart and planned prices. |
@@ -121,7 +121,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Pay](https://github.com/bloxent/paymenter-pay) | Twenty-two payment providers in one extension, from Revolut and GoCardless to Razorpay, Mercado Pago and Midtrans. Every key is tried before the first customer sees it. |
 | [Prices](https://github.com/bloxent/paymenter-prices) | What each way of paying costs, passed on or given back, and many prices changed at once with one press to undo it. |
 | [Quotes](https://github.com/bloxent/paymenter-quotes) | Quotes that become an order with one yes, contracts with a term, servers paid by the hour, and services that go to another person. |
-| [Regions](https://github.com/bloxent/paymenter-regions) | Money, language, tax and terms by country, with VAT numbers checked at the register of the EU. |
+| [Regions](https://github.com/bloxent/paymenter-regions) | Money, language, tax and terms by country and state, prices that follow the exchange rate, and VAT numbers checked at the register of the EU. |
 | [Reviews](https://github.com/bloxent/paymenter-reviews) | What people who paid say about your products, with your answers. Honest: a bad opinion is no reason to hide one. |
 | [Roost](https://github.com/bloxent/roost) | One design for your shop and your panel. Choose it once, both wear it. |
 | [Rules](https://github.com/bloxent/paymenter-rules) | When this happens, then do that: letters, tickets, credit and signed messages to other programs, without a line of code. |
