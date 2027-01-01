@@ -116,7 +116,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Machines](https://github.com/bloxent/paymenter-machines) | Sell whole servers: on your own Proxmox, VirtFusion or Virtualizor, at Hetzner, OVHcloud, DigitalOcean or Linode. |
 | [Move](https://github.com/bloxent/paymenter-move) | Move into Paymenter from WHMCS, Blesta, FOSSBilling or another Paymenter: with a trial before, and one press to take it back. |
 | [Offers](https://github.com/bloxent/paymenter-offers) | Sales that apply by themselves, coupons by link, prices for groups, suggestions in the cart and planned prices. |
-| [Pages](https://github.com/bloxent/paymenter-pages) | Build pages, a blog and help pages from parts, order the menu and the footer, and be found by search engines. |
+| [Pages](https://github.com/bloxent/paymenter-pages) | Build pages, a blog, help and product pages from parts, be found by search engines, with short links, comments and a first tour. |
 | [Partners](https://github.com/bloxent/paymenter-partners) | Shops under the name of your partners: their own address, logo and design, their own prices on top of yours, and a book of what they earn. |
 | [Pay](https://github.com/bloxent/paymenter-pay) | Twenty-two payment providers in one extension, from Revolut and GoCardless to Razorpay, Mercado Pago and Midtrans. Every key is tried before the first customer sees it. |
 | [Prices](https://github.com/bloxent/paymenter-prices) | What each way of paying costs, passed on or given back, and many prices changed at once with one press to undo it. |
