@@ -126,7 +126,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 41 extensions for it
 | [Roost](https://github.com/bloxent/roost) | One design for your shop and your panel. Choose it once, both wear it. |
 | [Rules](https://github.com/bloxent/paymenter-rules) | When this happens, then do that: letters, tickets, credit and signed messages to other programs, without a line of code. |
 | [Services](https://github.com/bloxent/paymenter-services) | Pause a service, pay ahead, all bills on one day, friends in a service, and why people leave. |
-| [Status](https://github.com/bloxent/paymenter-status) | A page that says what works: looks by itself every minute, planned work, news for those it concerns, and a closed sign for your shop. |
+| [Status](https://github.com/bloxent/paymenter-status) | A page that says what works: looks by itself every minute at web pages, machines, names, certificates and programs, planned work, news for those it concerns, and a closed sign for your shop. |
 | [Steps](https://github.com/bloxent/paymenter-steps) | Work you do by hand, step by step: customers follow it like a parcel, give what you need, and say yes to the result. |
 | [Stock](https://github.com/bloxent/paymenter-stock) | A waiting list that keeps the next open place, products that share what a machine has, and rules for who may order how much. |
 | [Tools](https://github.com/bloxent/paymenter-tools) | Fifteen Minecraft tools as pages of your shop: they bring visitors, and what somebody makes goes to their server with one press. |
