@@ -83,7 +83,7 @@ Right to left in Arabic, and made for the phone too:
   <a href="https://bloxent.github.io/paymenter/"><img src="https://github.com/bloxent/.github/raw/main/profile/banner-shop.png" alt="A shop with Paymenter in the look of the panel, on a computer and a phone" width="100%"></a>
 </p>
 
-You sell with [Paymenter](https://paymenter.org)? There are 39 extensions for it, with the same words and the same care:
+You sell with [Paymenter](https://paymenter.org)? There are 40 extensions for it, with the same words and the same care:
 
     curl -fsSL https://github.com/bloxent/bloxent/releases/latest/download/install.sh | sh -s -- --shop
 
@@ -108,6 +108,7 @@ You sell with [Paymenter](https://paymenter.org)? There are 39 extensions for it
 | [Downloads](https://github.com/bloxent/paymenter-downloads) | Sell files with versions, keys from a list and licenses for your own programs, with a signed answer to whoever asks. |
 | [Friends](https://github.com/bloxent/paymenter-friends) | Customers invite friends and both get something. Partners with terms of their own can ask for money instead of credit. |
 | [Guard](https://github.com/bloxent/paymenter-guard) | A second step by letter, signing in by a link, blocks, orders that look wrong, and the data of your customers in their own hands. |
+| [Hosting](https://github.com/bloxent/paymenter-hosting) | Sell websites, mail, cloud storage, VPN, voice and media: thirteen systems from cPanel to Jellyfin, with one page for your customers. |
 | [Identity](https://github.com/bloxent/paymenter-identity) | Know who orders: papers, age and company, looked at by you or by Stripe, and deleted afterwards. And sign in with the account of a company. |
 | [Insights](https://github.com/bloxent/paymenter-insights) | What comes in, what is still open, what comes in every month, who may leave and why others did. |
 | [Invoices](https://github.com/bloxent/paymenter-invoices) | Four designs for invoices, readable in Arabic too, several bills paid as one, notes, and lists for the bookkeeping. |
@@ -294,7 +295,7 @@ Bloxent is an independent project. It is not made or supported by the Pterodacty
   <a href="https://bloxent.github.io/ar/paymenter/"><img src="https://github.com/bloxent/.github/raw/main/profile/banner-shop.png" alt="متجر Paymenter بمظهر اللوحة على الحاسوب والهاتف" width="100%"></a>
 </p>
 
-إن كنت تبيع عبر [Paymenter](https://paymenter.org) فهناك 39 إضافة له: تصميم Roost نفسه للمتجر واللوحة، وتسجيل دخول واحد، وخادم يُنشأ عند الدفع، وفواتير وتحويل بنكي ونطاقات وغيرها. تعدّل كل صفحة وأنت تراها، بلا تعديل ملفات. لم نجرّب مدفوعات حقيقية ولا حسابات حقيقية لدى مسجّلي النطاقات، ويذكر README كل إضافة ذلك.
+إن كنت تبيع عبر [Paymenter](https://paymenter.org) فهناك 40 إضافة له: تصميم Roost نفسه للمتجر واللوحة، وتسجيل دخول واحد، وخادم يُنشأ عند الدفع، وفواتير وتحويل بنكي ونطاقات وغيرها. تعدّل كل صفحة وأنت تراها، بلا تعديل ملفات. لم نجرّب مدفوعات حقيقية ولا حسابات حقيقية لدى مسجّلي النطاقات، ويذكر README كل إضافة ذلك.
 
 ### لماذا اسمه Bloxent
 
